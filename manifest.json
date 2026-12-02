@@ -11,13 +11,13 @@
   "lang": "es",
   "icons": [
     {
-      "src": "https://api.qrserver.com/v1/create-qr-code/?size=192x192&data=Aldo%20Fernandez%20Eventos",
+      "src": "logo.jpeg",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://api.qrserver.com/v1/create-qr-code/?size=512x512&data=Aldo%20Fernandez%20Eventos",
+      "src": "logo.jpeg",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
