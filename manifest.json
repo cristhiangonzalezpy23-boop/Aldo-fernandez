@@ -1,0 +1,26 @@
+{
+  "name": "Aldo Fernández — Eventos & Recepción",
+  "short_name": "Aldo Eventos",
+  "description": "Control de acceso, gestión de invitados y código QR para eventos y recepción de Aldo Fernández.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#070d19",
+  "theme_color": "#070d19",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "https://api.qrserver.com/v1/create-qr-code/?size=192x192&data=Aldo%20Fernandez%20Eventos",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://api.qrserver.com/v1/create-qr-code/?size=512x512&data=Aldo%20Fernandez%20Eventos",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
